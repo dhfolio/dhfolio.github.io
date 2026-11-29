@@ -2241,6 +2241,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:ca93f9be-be17-4f41-b575-c4b62b6ed65c",
+   "doi": "10.1109/mssc.2026.3722455",
+   "title": "",
+   "year": "",
+   "authors": "",
+   "journal": "",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "other",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:cce142f1-0e8e-430a-adcc-a92aa33f2ed6",
    "doi": "10.1016/j.scib.2018.07.004",
    "title": "Reflections on the past, present and future of condensed matter physics",
