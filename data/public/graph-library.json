@@ -1249,6 +1249,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:7246fe7c-c28b-4bd7-972f-c051f10b594f",
+   "doi": "10.1021/acsnano.6c11972",
+   "title": "Sliding\nFerroelectric Tunnel Junctions with Ultrahigh\nTunneling Electroresistance",
+   "year": "2026",
+   "authors": "Haolin You, Chen Shao, Saagar Kolachina, Adrian Jonathan Lim, Robert Boyd, Chengdong Wang, Fan Fei, Carter Fox, Sina Najmaei, Jun Xiao, Daniel A. Rhodes, Xiaofeng Qian, Ying Wang",
+   "journal": "ACS Nano",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:736dc4d8-ecfc-43b2-8c85-09a6f5b565d2",
    "doi": "10.48550/arxiv.2603.02346",
    "title": "Large Electron Model: A Universal Ground State Predictor",
@@ -2901,6 +2917,10 @@
   {
    "source": "p:71204cca-f92b-458a-9019-591c8fedc8af",
    "target": "p:68f5511a-46e9-438f-ad00-245b5bb86264"
+  },
+  {
+   "source": "p:7246fe7c-c28b-4bd7-972f-c051f10b594f",
+   "target": "p:13f3ca20-03ce-4621-b805-83e3b0c90630"
   },
   {
    "source": "p:7b47707b-0871-4fbf-882d-fa82c169e671",
