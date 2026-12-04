@@ -1169,6 +1169,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:6c273a00-2c30-4c25-9205-2e9ba360f6ea",
+   "doi": "10.1039/d6nh00035e",
+   "title": "Ferroelectricity in wurtzite atomic layer annealed aluminum nitride thin films",
+   "year": "2026",
+   "authors": "Dominic A. Dalba, Dilan M. Gamachchi, Indeewari M. Karunarathne, Bipin Bhattarai, Xiaoman Zhang, Wangwang Xu, Somayeh Saadat Niavol, Dongmei Cao, W. J. Meng, Andrew C. Meng",
+   "journal": "Nanoscale Horiz.",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:6eb43034-ff7f-4306-a4c3-39f3f2a95f10",
    "doi": "10.1038/s41563-026-02578-7",
    "title": "The data-only illusion in materials discovery",
@@ -2865,6 +2881,10 @@
   {
    "source": "p:68f5511a-46e9-438f-ad00-245b5bb86264",
    "target": "p:e69c7c84-de50-4ded-916b-d7a52e0acc8a"
+  },
+  {
+   "source": "p:6c273a00-2c30-4c25-9205-2e9ba360f6ea",
+   "target": "p:68f5511a-46e9-438f-ad00-245b5bb86264"
   },
   {
    "source": "p:6ef81d53-16d0-4b81-bfe2-206e55249f6a",
