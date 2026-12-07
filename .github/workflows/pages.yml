@@ -9,6 +9,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      simulate_flake:
+        description: Make the first deploy attempt fail, to test the retry
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -27,7 +32,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry1.outputs.page_url || steps.deployment_retry2.outputs.page_url }}
     steps:
       # Branch tip rather than the event SHA: a run that queued behind another must not deploy older data.
       - uses: actions/checkout@v7
@@ -42,5 +47,26 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # deploy-pages fails now and then on GitHub's side although the artifact
+      # was uploaded ("No artifacts named github-pages were found", "Deployment
+      # failed, try again later"; seen 2026-12-04 and 2026-12-07). A failed run
+      # leaves visitors on old data until the next edit, so try up to three
+      # times; only the last attempt can fail the run.
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.simulate_flake && 'missing-on-purpose' || 'github-pages' }}
+      - name: Wait before the second attempt
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+      - id: deployment_retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before the third attempt
+        if: steps.deployment_retry1.outcome == 'failure'
+        run: sleep 60
+      - id: deployment_retry2
+        if: steps.deployment_retry1.outcome == 'failure'
         uses: actions/deploy-pages@v5
