@@ -2545,6 +2545,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:e97a89f3-eb38-4b5d-956d-90ac6532f7e3",
+   "doi": "10.1038/s41467-026-79545-y",
+   "title": "First-order polarization process as an alternative to antiferroelectricity",
+   "year": "2026",
+   "authors": "Louis Bastogne, Lukas Korosec, Yuchuan Wang, Evgenios Stylianidis, Daniel G. Porter, Gareth Nisbet, Clémentine Thibault, Jean-Marc Triscone, Marios Hadjimichael, Philippe Ghosez",
+   "journal": "Nat Commun",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:ea3c8071-61a6-4625-8a53-1ad49b379c70",
    "doi": "10.26599/nr.2026.94908815",
    "title": "Overcoming the thickness scaling limit in hafnium-based ferroelectrics via interfacial strain and conductivity engineering",
@@ -4065,6 +4081,10 @@
   {
    "source": "p:e6c0b226-8da7-460b-9eed-1dca8ff06c6b",
    "target": "p:scholar-2026-04-10T19:55:42-1"
+  },
+  {
+   "source": "p:e97a89f3-eb38-4b5d-956d-90ac6532f7e3",
+   "target": "p:a541c972-7895-403f-a6b1-2f8512bc5eec"
   },
   {
    "source": "p:f1494fb4-d2c7-4dd0-9296-ec6a83ce8e81",
