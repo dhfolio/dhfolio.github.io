@@ -2049,6 +2049,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:b262b76b-d9ef-4eae-9995-942d64674785",
+   "doi": "10.1038/s41563-026-02826-w",
+   "title": "A sliding ferroelectric resonant tunnel junction",
+   "year": "2026",
+   "authors": "Noam Raab, Renu Yadav, Yakov Bloch, Youngki Yeo, Chen Verbizky Maoz, Yoav Sharaby, Iva Plutnarová, Zdeněk Sofer, Kenji Watanabe, Takashi Taniguchi, Moshe Ben Shalom",
+   "journal": "Nat. Mater.",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:b9cdb7e9-3458-4da5-98a6-6c7184d08b51",
    "doi": "10.1038/s41928-026-01680-7",
    "title": "Navigating the pitfalls of two-dimensional ferroelectricity",
@@ -3016,6 +3032,10 @@
   },
   {
    "source": "p:b13ecd61-af5c-4572-b367-cea8c83eebe9",
+   "target": "p:13f3ca20-03ce-4621-b805-83e3b0c90630"
+  },
+  {
+   "source": "p:b262b76b-d9ef-4eae-9995-942d64674785",
    "target": "p:13f3ca20-03ce-4621-b805-83e3b0c90630"
   },
   {
