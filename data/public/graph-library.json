@@ -2065,6 +2065,38 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:b4d30c55-2554-4048-9f85-a6133db7f9c6",
+   "doi": "10.1002/adma.75469",
+   "title": "Aluminum Scandium Nitride (AlScN) for Advanced Devices: Physical Mechanisms and Emerging Applications",
+   "year": "2026",
+   "authors": "Zhigang Wang, Jiale Wan, Ting Li, Lele Zhang, Qilin Hua",
+   "journal": "Advanced Materials",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "review",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
+   "id": "p:b52bb295-2ec2-43cc-85b9-80cc23102f72",
+   "doi": "10.1038/s41565-026-02354-3",
+   "title": "Engineering grain boundary commensurability for ferroelectric stabilization in hafnia-based films",
+   "year": "2026",
+   "authors": "Chuqiao Shi, Xinyan Li, Xing He, Kaiji Zhao, Jesse Schimpf, Akash Surampalli, Adan Mireles, Sergio Puebla, Yi Jiang, Ramamoorthy Ramesh, Xiaofeng Qian, Lane W. Martin, Andrew M. Rappe, Yimo Han",
+   "journal": "Nat. Nanotechnol.",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:b9cdb7e9-3458-4da5-98a6-6c7184d08b51",
    "doi": "10.1038/s41928-026-01680-7",
    "title": "Navigating the pitfalls of two-dimensional ferroelectricity",
@@ -3037,6 +3069,18 @@
   {
    "source": "p:b262b76b-d9ef-4eae-9995-942d64674785",
    "target": "p:13f3ca20-03ce-4621-b805-83e3b0c90630"
+  },
+  {
+   "source": "p:b4d30c55-2554-4048-9f85-a6133db7f9c6",
+   "target": "p:0c49cb66-46bb-47cb-aded-5109d4d988a0"
+  },
+  {
+   "source": "p:b52bb295-2ec2-43cc-85b9-80cc23102f72",
+   "target": "p:14bd2b41-70da-4e44-8d80-a9424e038480"
+  },
+  {
+   "source": "p:b52bb295-2ec2-43cc-85b9-80cc23102f72",
+   "target": "p:b2420e62-675c-43ca-a1c3-306bc0e2e353"
   },
   {
    "source": "p:b9cdb7e9-3458-4da5-98a6-6c7184d08b51",
