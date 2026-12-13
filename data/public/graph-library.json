@@ -913,6 +913,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:5f239140-1c3e-4f44-b0b9-30a474b8510a",
+   "doi": "2612.13844v1",
+   "title": "https://arxiv.org/abs/2612.13844v1",
+   "year": "",
+   "authors": "",
+   "journal": "",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:605cac7f-eb3f-4e8d-bb73-8a1ff78967d5",
    "doi": "10.1126/science.ads6023",
    "title": "Bridging experiment and theory of relaxor ferroelectrics with multislice electron ptychography",
