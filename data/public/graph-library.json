@@ -609,6 +609,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:4456cfda-533c-4a70-87a3-f1a57a0d7578",
+   "doi": "10.1038/s41586-026-11254-4",
+   "title": "Flat-band-induced integer doping and phase transition in monolayer graphene",
+   "year": "2026",
+   "authors": "Z. Wang, C. Moulsdale, X. Guo, J. Liu, Z. Qiu, I. Soltero, Z. Jiang, M. Holwill, J. Wu, H. Sun, Z. Chai, A. J. H. Jones, M. Zhu, J. Yin, C. P. Y. Wong, T. Taniguchi, K. Watanabe, K. E. J. Goh, S. V. Morozov, A. Mishchenko, S. Ulstrup, L. Lin, A. H. MacDonald, G. Yu, M. I. Katsnelson, J. Lu, V. I. Fal’ko, A. K. Geim, P. Huang, C. R. Woods, K. S. Novoselov",
+   "journal": "Nature",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:445703e5-fd1c-4685-9ccc-77b45e44c80b",
    "doi": "10.1038/s41586-026-10265-5",
    "title": "Towards end-to-end automation of AI research",
@@ -2921,6 +2937,14 @@
   {
    "source": "p:4229c659-c4dc-4ec2-b196-72175e957f1a",
    "target": "p:fc5e28e9-05be-459a-8413-d61e9e66b753"
+  },
+  {
+   "source": "p:4456cfda-533c-4a70-87a3-f1a57a0d7578",
+   "target": "p:13f3ca20-03ce-4621-b805-83e3b0c90630"
+  },
+  {
+   "source": "p:4456cfda-533c-4a70-87a3-f1a57a0d7578",
+   "target": "p:f203c1a3-f44d-4451-a72f-2f7a589a9599"
   },
   {
    "source": "p:47ad6c94-e765-435b-882d-dfd624678e5a",
