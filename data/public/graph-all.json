@@ -865,6 +865,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:577a9a5f-2352-4b38-a85f-ba2817f984fc",
+   "doi": "10.1557/s43577-026-01222-8",
+   "title": "When ferroelectrics meet spintronics: Controlling spin with polar symmetry",
+   "year": "2026",
+   "authors": "Deokyoung Kang, Tae Yeon Kim, Margaret R. Quinn, James M. Rondinelli, Lane W. Martin",
+   "journal": "MRS Bulletin",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:58e28de7-6539-4816-8023-0f033c95fc59",
    "doi": "10.1038/s41562-026-02420-9",
    "title": "Why artificial intelligence detectors could penalize academic writing",
@@ -3921,6 +3937,10 @@
   {
    "source": "p:54594aa7-242f-4e6e-aa2d-1ee38d441a93",
    "target": "p:scholar-2026-04-10T19:55:42-5"
+  },
+  {
+   "source": "p:577a9a5f-2352-4b38-a85f-ba2817f984fc",
+   "target": "p:1390eebc-72f1-44d3-8844-93d3d5b17ca6"
   },
   {
    "source": "p:5efb8b43-cbd5-4141-9add-741f3b8e80e4",
