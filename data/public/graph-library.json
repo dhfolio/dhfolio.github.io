@@ -545,6 +545,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:3d54add8-a445-4f12-894f-53ad261c2b5a",
+   "doi": "10.1021/acsnano.6c16478",
+   "title": "",
+   "year": "",
+   "authors": "",
+   "journal": "",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "paper",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:4006beb5-3a5a-436e-baad-2f3ce667f24d",
    "doi": "10.1038/s41586-026-10652-y",
    "title": "A multi-agent system for automating scientific discovery",
