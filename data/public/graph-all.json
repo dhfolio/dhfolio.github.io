@@ -609,6 +609,22 @@
    "correspondingRole": "none"
   },
   {
+   "id": "p:4236f42d-4890-43bb-8032-422d407f5778",
+   "doi": "10.1038/s42254-026-01017-5",
+   "title": "Scalable quantum computing with microwave–optical links",
+   "year": "2026",
+   "authors": "Matthew J. Weaver, Georg Arnold, Hannah Weaver, Simon Gröblacher, Robert Stockill",
+   "journal": "Nat Rev Phys",
+   "isMine": false,
+   "inLibrary": true,
+   "kind": "seed",
+   "type": "review",
+   "referenceCount": 0,
+   "authorOrder": null,
+   "isCoFirst": false,
+   "correspondingRole": "none"
+  },
+  {
    "id": "p:4449ed56-acdf-47b1-a92b-104ef6741c2e",
    "doi": "10.1109/imw68301.2026.11532920",
    "title": "Novel Channel Backside Engineering for Highly Reliable QLC Operation in 3D Flash Memory",
